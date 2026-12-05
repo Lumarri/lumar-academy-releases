@@ -4,9 +4,9 @@
 
 Tu academia anime para aprender matemáticas, física, computación, idiomas y ciencias sociales con personajes, teoría y ejercicios paso a paso.
 
-**[Descargar para Android · Versión 1.10.0](https://github.com/Lumarri/lumar-academy-releases/releases/tag/v1.10.0)**
+**[Descargar para Android · Versión 1.10.1](https://github.com/Lumarri/lumar-academy-releases/releases/tag/v1.10.1)**
 
-En **Assets**, descarga `Lumar-Academy-v1.10.0.apk`. `SHA256SUMS.txt` permite verificar el archivo. El código de la app permanece privado. Los ZIP/TAR de «Source code» contienen solo esta presentación y las capturas.
+En **Assets**, descarga `Lumar-Academy-v1.10.1.apk`. `SHA256SUMS.txt` permite verificar el archivo. El código de la app permanece privado. Los ZIP/TAR de «Source code» contienen solo esta presentación y las capturas.
 
 <p align="center">
   <img src="screenshots/inicio_sakura_kurisu.png" width="220" alt="Inicio nocturno con saludo personalizado y Kurisu encima del diálogo" />
@@ -16,7 +16,9 @@ En **Assets**, descarga `Lumar-Academy-v1.10.0.apk`. `SHA256SUMS.txt` permite ve
 
 **32 cursos · 437 etapas · 10.690 ejercicios**, más ejemplos resueltos y 208 lecturas de idiomas. Fórmulas LaTeX, pistas, explicación de errores y progreso guardado en tu dispositivo.
 
-**Nuevo en 1.10.0 · Una academia renovada:** Álgebra, Geometría y Trigonometría incorporan 38 secciones de teoría, 38 ejemplos adicionales, 19 laboratorios interactivos y 19 comprobaciones conceptuales en español e inglés, conservando sus 380 ejercicios y el progreso.
+**Nuevo en 1.10.1 · Una academia más fluida:** contenido construido según aparece, menos reconstrucciones al guardar, caché limitada de notación LaTeX y retratos adaptados a su tamaño de pantalla. Mantiene las tutoras, el diseño y todo el contenido. El objetivo de 60 FPS sostenidos sigue pendiente de medir en un teléfono real.
+
+**Desde 1.10.0 · Una academia renovada:** Álgebra, Geometría y Trigonometría incorporan 38 secciones de teoría, 38 ejemplos adicionales, 19 laboratorios interactivos y 19 comprobaciones conceptuales en español e inglés, conservando sus 380 ejercicios y el progreso.
 
 **El taller de Karane crece a 18 etapas y 360 retos:** 303 problemas nuevos sustituyen variantes repetitivas y amplían el temario con decimales periódicos y error, sucesiones, funciones aritméticas, Euler y órdenes, residuos cuadráticos y fracciones continuas. Hay teoría por secciones, ejemplos, pistas y pasos resueltos. Karane estrena más comentarios con Hakari, Rentarou y cuarta pared: «¡No me obligues a demostrarlo por contradicción!». Dispone de 140 frases de reacción y de introducciones y despedidas por etapa.
 
